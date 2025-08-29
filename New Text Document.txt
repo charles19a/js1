@@ -1,0 +1,73 @@
+Great, Charles! 💪 Here are 5 beginner-friendly DOM exercises to practice your JavaScript skills. Try these in your browser with HTML + JS.
+
+🧪 Exercise 1: Change Text on Button Click
+HTML:
+
+html
+Copy
+Edit
+<button id="changeBtn">Change Text</button>
+<p id="text">Old Text</p>
+Task:
+
+When the button is clicked, change the <p> text to: "New Text Changed!"
+
+🧪 Exercise 2: Change Background Color
+HTML:
+
+html
+Copy
+Edit
+<button id="colorBtn">Change Background</button>
+<div id="box" style="width:100px; height:100px; background-color:lightgray;"></div>
+Task:
+
+When you click the button, change the div background color to skyblue.
+
+🧪 Exercise 3: Show/Hide Text
+HTML:
+
+html
+Copy
+Edit
+<button id="toggleBtn">Show/Hide</button>
+<p id="hiddenText">You can see me!</p>
+Task:
+
+Toggle the visibility of the <p> tag every time the button is clicked.
+
+Use .style.display = "none" and "block".
+
+🧪 Exercise 4: Counter with + / - / Reset
+HTML:
+
+html
+Copy
+Edit
+<h2 id="count">0</h2>
+<button id="inc">+</button>
+<button id="dec">-</button>
+<button id="reset">Reset</button>
+Task:
+
++ button increases the number
+
+- button decreases it
+
+Reset sets it to 0
+
+🧪 Exercise 5: Get Input Value and Show
+HTML:
+
+html
+Copy
+Edit
+<input type="text" id="username" placeholder="Enter name">
+<button id="greetBtn">Greet</button>
+<p id="greeting"></p>
+Task:
+
+When the button is clicked, show a message in the <p> like:
+Hello, Charles! (based on input)
+
+Would you like me to give you the JavaScript code for one of these as a hint or solution?
